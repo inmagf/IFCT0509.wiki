@@ -23,3 +23,5 @@ La sintaxis de los nombres de dominio se discute en varios RFC -- RFC 1035, RFC 
 ![](http://grabilla.com/0510c-cfa14252-20a7-49f4-b68f-cc55566f17a2.png)
 
 #### ¿Que es un servidor y un cliente?
+
+![](http://grabilla.com/0510c-0170329f-9abb-4e5e-be18-9b2bc559dffe.png)
