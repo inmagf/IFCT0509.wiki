@@ -33,14 +33,13 @@ xampp es para x-os, Apache, MySQL, PHP, Perl.
 
 # 3-- Enumera Lenguajes de programación para desarrollar weds
 
-1. Responsive Web
+# 1. Responsive Web
 Es la creación de páginas web que tienen la propiedad de que su contenido se adapta a cualquiera de los dispositivos (independiente del tamaño de su pantalla), navegadores…que se puso tan de moda el año pasado. Es sabido que en el 2014 seguirán apareciendo nuevos gadget con nuevos formatos y resoluciones para las Smart TV, Smart Watches, Google Glass…y necesitarán que las webs estén preparadas y sean adaptables.
 
 ¡Ah! Y los iconos también se vuelven responsivos.
-2. HTML5, CSS3, AngularJS...
+# 2. HTML5, CSS3, AngularJS...
 No hay que decir que ya hace un tiempo que venimos utilizando lenguajes de programación web HTML, CSS y JavaScript, y actualmente seguiremos usando las versiones HTLM5, CSS3 y la programación con JQuery, AJAX, AngularJS, y otros frameworks.
 
-3. Python y DJango
+# 3. Python y DJango
 
-
-
+En el 2012 entraron con fuerza estos dos lenguajes de programación web. pero se especula que en éste 2014 tanto Phyton como Ruby se posicionarán aún más y le seguirán comiendo mercado al lenguaje PHP.
