@@ -21,8 +21,12 @@ PHP se utiliza para generar páginas web dinámicas. Recordar que llamamos pági
 # 2--¿Qué es Lamp Wamp Mamp?
 ![](http://grabilla.com/0510e-7054cbda-b5ac-4d5e-b7d2-5c45f56e73af.png)
 
-
-
-
+Lámpara es para el sistema operativo Linux 
+Wamp es para el sistema operativo Windows 
+Mamp es para el sistema operativo Mac OS X.
+xampp es para x-os, Apache, MySQL, PHP, Perl. 
+ LAMP es un paquete de combinar   L inux,  Un Pache,  M ySQL y  P HP.
+ WAMP Server es trabajo sólo en Windows del sistema operativo.
+ MAMP Server es trabajar en MAC sólo sistema operativo.
 
 
