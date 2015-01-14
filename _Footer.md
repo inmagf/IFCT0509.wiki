@@ -43,3 +43,5 @@ No hay que decir que ya hace un tiempo que venimos utilizando lenguajes de progr
 # 3. Python y DJango
 
 En el 2012 entraron con fuerza estos dos lenguajes de programación web. pero se especula que en éste 2014 tanto Phyton como Ruby se posicionarán aún más y le seguirán comiendo mercado al lenguaje PHP.
+
+4--
