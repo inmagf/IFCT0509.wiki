@@ -1,4 +1,4 @@
-1-- ###¿Qué es apache ,mysql,php?
+## 1¿Qué es apache ,mysql,php?
 
 ![](http://grabilla.com/0510e-d8348379-300d-4af7-b1ab-38ff3c415097.png)
 
@@ -18,7 +18,8 @@ PHP es un lenguaje de código abierto muy popular, adecuado para desarrollo web 
 PHP se utiliza para generar páginas web dinámicas. Recordar que llamamos página estática a aquella cuyos contenidos permanecen siempre igual, mientras que llamamos páginas dinámicas a aquellas cuyo contenido no es el mismo siempre. Por ejemplo, los contenidos pueden cambiar en base a los cambios que haya en una base de datos, de búsquedas o aportaciones de los usuarios, etc.
 
 
-2--¿Qué es Lamp WAmp Mamp?
+# 2--¿Qué es Lamp Wamp Mamp?
+![](http://grabilla.com/0510e-7054cbda-b5ac-4d5e-b7d2-5c45f56e73af.png)
 
 
 
