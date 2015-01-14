@@ -18,5 +18,10 @@ PHP es un lenguaje de código abierto muy popular, adecuado para desarrollo web 
 PHP se utiliza para generar páginas web dinámicas. Recordar que llamamos página estática a aquella cuyos contenidos permanecen siempre igual, mientras que llamamos páginas dinámicas a aquellas cuyo contenido no es el mismo siempre. Por ejemplo, los contenidos pueden cambiar en base a los cambios que haya en una base de datos, de búsquedas o aportaciones de los usuarios, etc.
 
 
+2--¿Qué es Lamp WAmp Mamp?
+
+
+
+
 
 
